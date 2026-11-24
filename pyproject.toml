@@ -1,0 +1,13 @@
+[project]
+name = "claude-pong"
+version = "0.1.0"
+description = "Building pong with Claude, a large language model, using Python and Pygame,which will learn to play pong by itself."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+]
+
+[project.scripts]
+pong = "pong:main"
