@@ -5,8 +5,11 @@ description = "Building pong with Claude, a large language model, using Python a
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
+    "matplotlib>=3.10.9",
     "numpy>=2.2.6",
     "pandas>=2.3.3",
+    "pygame>=2.6.1",
+    "torch>=2.14.1",
 ]
 
 [project.scripts]

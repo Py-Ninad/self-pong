@@ -58,7 +58,7 @@ pong-ai-portfolio/
 ├── SYLLABUS.md                   # lessons + assignments (this file)
 ├── GLOSSARY.md                   # notation & cheat sheets (companion file)
 ├── README.md                     # update as you go
-└── requirements.txt              # numpy, pygame, torch, matplotlib, pandas
+└── pyproject.toml                # numpy, pygame, torch, matplotlib, pandas
 ```
 
 > **Git habit (see `GLOSSARY.md` §5 for the exact commands):**
@@ -224,7 +224,7 @@ underlying math, different training signal.
 - Install Python dependencies: `pip install -r requirements.txt` (contents:
   `numpy`, `pygame`, `torch`, `matplotlib`, `pandas`).
 - Create the folder structure from Section 0 above inside a new PyCharm
-  project called `pong-ai-portfolio`.
+  project called `claude-pong`.
 - Drop the provided `env/pong_env.py` into `env/`, and confirm it runs:
   `python env/pong_env.py` should open a window where arrow keys move your
   paddle against the built-in bot.
